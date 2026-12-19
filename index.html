@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Para Bemy — Nivel 1</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <main class="marco">
+    <header class="encabezado">
+      <h1 id="titulo"></h1>
+      <p class="subtitulo">nivel 1 · primer mes. tocá la caja y armá los 9 cupones.</p>
+      <div class="progreso" aria-label="Progreso de cupones">
+        <span>Cupones</span>
+        <div id="barra" aria-hidden="true"></div>
+        <span id="numero">0/9</span>
+      </div>
+    </header>
+
+    <section class="escena">
+      <button class="caja" id="caja" type="button" aria-label="Abrir la caja y sacar un cupón">
+        <div id="tapa"></div>
+        <div id="cuerpo"></div>
+        <div id="chispas"></div>
+      </button>
+      <p class="indicacion" id="indicacion">Tocá la caja</p>
+    </section>
+
+    <section class="cuadro" aria-label="Cupón actual">
+      <div id="titulo-dialogo"></div>
+      <p id="texto-dialogo"></p>
+      <div id="subtexto"></div>
+      <a class="boton" id="enlace" target="_blank" rel="noopener noreferrer" hidden>Escuchar canción</a>
+    </section>
+
+    <p class="solo-lector" id="lector" aria-live="polite"></p>
+
+    <section id="final" hidden>
+      <div id="nutria" aria-hidden="true"></div>
+      <h2>Nivel 1 completado</h2>
+      <p id="texto-final"></p>
+      <div class="acciones-final">
+        <button class="boton" id="boton-otra-vez" type="button">escuchar otra vez</button>
+        <button class="boton secundario" id="boton-reiniciar" type="button">jugar de nuevo</button>
+      </div>
+    </section>
+
+    <section id="inventario" aria-labelledby="titulo-inventario">
+      <h2 id="titulo-inventario">inventario</h2>
+      <div id="casilleros"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
